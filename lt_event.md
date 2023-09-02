@@ -83,3 +83,15 @@ https://libecity.com/room_list?room_id=Programming-Make-Money&comment_id=qWJSv2P
 ```
   - [リベシティバーチャルオフィス（oVice）チャット](https://libecity.com/room_list?room_id=VirtualOffice)で周知  
 参考: [【oVice／よくある質問】リベシティバーチャルオフィスでイベントを企画したい](https://tayori.com/faq/d3c2c6c7cc3a5e4588e506f60eaf70a0e6765156/detail/f012969fe31ce559fa24f6a217a153e2a2fe5829/)
+
+## 当日
+- LT会の簡単な説明
+  - ミーティング玉をクリックすると音が聞こえ易くなるよ
+  - 話中にガンガン感想をつぶやこう!
+  - メンション飛ばすようにしましょ
+  - 囲ったら早い
+  - 前のチャットを押したらさらに早い
+- 日程感
+  - シャッフルして発表
+  - 終わったら懇親会(聞き専でもOK)
+  - 質問は懇親会に
