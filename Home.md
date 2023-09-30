@@ -12,3 +12,4 @@
 ※ 利用自由
 
 ![プログラミング もくもく会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/1f2bf789-49d7-468f-b9c1-8ada409b5767)
+![プログラミング部 LT会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/19f4b767-dc9a-48eb-a36d-af3238ed0087)
