@@ -2,14 +2,45 @@
 ## なにこれ
 もくもくチャットの説明用リポジトリ
 
+イラッサイマセ🍛
+非公式もくもくチャットにようこそ🙌  
+このSlackの簡単なヘルプです
+
+### Q. 名前の設定はどうしたら？
+特に指定ありませんが、{ 氏名: リベと同一のもの, 表示名: ローマ字 } がおすすめです。  
+チャット入力時に@を打てばサジェストが `@oratake` のように出るので、メンションを飛ばす際はローマ字のほうが飛ばしやすいためです  
+画像などもリベと同じになっているとわかりやすいかと思います  
+
+[表示名を変更する | Slackヘルプセンター](https://slack.com/intl/ja-jp/help/articles/216360827-%E8%A1%A8%E7%A4%BA%E5%90%8D%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B#:~:text=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E3%81%A7,%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
+
+### Q. みんなどこにいるの？
+自分のチャンネルに引っ込んでるかもしれません。  
+以下のヘルプを参考に色々なtimesに参加してみてください。  
+timesを作っている以上、参加してほしくない人はあまりいないと思いますので、どんどん参加してみましょう。
+
+[チャンネルに参加する | Slackヘルプセンター](https://slack.com/intl/ja-jp/help/articles/205239967-チャンネルに参加する#:~:text=左サイドバーの上部,する」をクリックします。)
+
+### Q. 分報ってなに？
+チャンネルを見ると [#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)のように `times-` というプレフィクスが付いていることに気づいたかもしれません。  
+これは分報という文化で、簡単に言うと社内Twitter(現:X)のようなものです。  
+
+↓詳しくはこちらのスライドを参照  
+[timesはいいぞおじさん「timesはいいぞ」](https://www.docswell.com/s/lily_otk/Z384WJ-2023-10-13-163010)
+
+### Q. どう使えばいいの？
+リベよりもクローズなので、自分の作業記録などを書きつらねるのが良いかと思われます  
+新規にご自分のチャンネルを作成され(times-ご自分のローマ字名)、ここに好きなように書かれるとよいかと思います。  
+使い方の参考 [#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z) 
+
+### Q. 何だこの治安の悪いEmoji
+この<img src="https://emoji.slack-edge.com/T04BBQE7K16/chian/3aab01d6918ed316.png" alt="治安" width="32" />の「よい」Emojiは自由に追加していただいて構いません<img src="https://emoji.slack-edge.com/T04BBQE7K16/fast_parrot/9397e20b1db80f4c.gif" alt="fast_parrot" width="32" />。  
+Emoji入力の際にはサジェストがでるので、基本emoji名はローマ字がよく、また名前は長くても大丈夫かなと思います。  
+Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K16/deal_with_it_parrot/5b5e08ecf1d83801.gif" alt="deal_with_it_parrot" width="32" />
+
 ## TODO
 - 登録から分報(times)作成の流れなどを書きたい
 - 今後やりたいことなどもカンバンにしておいておきたい
 - SlackbotとかこのOrganizationのRepositoryとして管理すれば良いのでは(智将
-
-## 分報とは？
-↓こちらのスライド参照  
-[timesはいいぞおじさん「timesはいいぞ」](https://www.docswell.com/s/lily_otk/Z384WJ-2023-10-13-163010)
 
 ## カンバンにつかえうるgif
 
