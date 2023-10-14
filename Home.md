@@ -7,6 +7,10 @@
 - 今後やりたいことなどもカンバンにしておいておきたい
 - SlackbotとかこのOrganizationのRepositoryとして管理すれば良いのでは(智将
 
+## 分報とは？
+↓こちらのスライド参照  
+[timesはいいぞおじさん「timesはいいぞ」](https://www.docswell.com/s/lily_otk/Z384WJ-2023-10-13-163010)
+
 ## カンバンにつかえうるgif
 
 ※ 利用自由
