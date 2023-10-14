@@ -37,6 +37,8 @@ timesを作っている以上、参加してほしくない人はあまりいな
 Emoji入力の際にはサジェストがでるので、基本emoji名はローマ字がよく、また名前は長くても大丈夫かなと思います。  
 Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K16/deal_with_it_parrot/5b5e08ecf1d83801.gif" alt="deal_with_it_parrot" width="32" />
 
+参考: [治安のいいEmojiのつくりかた(スライド)](https://oratake.github.io/slide-make-brilliant-emoji/)
+
 ## TODO
 - 登録から分報(times)作成の流れなどを書きたい
 - 今後やりたいことなどもカンバンにしておいておきたい
