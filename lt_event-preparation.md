@@ -119,3 +119,8 @@ LT会後は雑談会(聞き専可)もありますのでお気軽にご参加く�
   - シャッフルして発表
   - 終わったら懇親会(聞き専でもOK)
   - 質問は懇親会に
+
+## カンバンにつかえうるgif
+
+![プログラミング部 LT会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/19f4b767-dc9a-48eb-a36d-af3238ed0087)
+もうちょいおしゃれな奴作れる方求む!
