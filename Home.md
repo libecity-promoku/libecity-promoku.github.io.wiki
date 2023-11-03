@@ -32,6 +32,11 @@ timesを作っている以上、参加してほしくない人はあまりいな
 新規にご自分のチャンネルを作成され(times-ご自分のローマ字名)、ここに好きなように書かれるとよいかと思います。  
 使い方の参考 [#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z) 
 
+### Q. 自分のチャンネルを作ってもいい？
+![](https://www.universal-music.co.jp/offcourse/wp-content/uploads/sites/13/2017/06/offcourse-main.jpg)
+もちろんです! お気軽に賑わせてください
+チャンネル名は周りと同様に
+
 ### Q. 何だこの治安の悪いEmoji
 この<img src="https://emoji.slack-edge.com/T04BBQE7K16/chian/3aab01d6918ed316.png" alt="治安" width="32" />の「よい」Emojiは自由に追加していただいて構いません<img src="https://emoji.slack-edge.com/T04BBQE7K16/fast_parrot/9397e20b1db80f4c.gif" alt="fast_parrot" width="32" />。  
 Emoji入力の際にはサジェストがでるので、基本emoji名はローマ字がよく、また名前は長くても大丈夫かなと思います。  
@@ -50,3 +55,6 @@ Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K
 
 ![プログラミング もくもく会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/1f2bf789-49d7-468f-b9c1-8ada409b5767)
 
+## 文責
+oratake
+質問、提言などは[こちらの窓(#times-oratake)](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z?cdn_fallback=2)まで
