@@ -27,15 +27,29 @@ timesを作っている以上、参加してほしくない人はあまりいな
 ↓詳しくはこちらのスライドを参照  
 [timesはいいぞおじさん「timesはいいぞ」](https://www.docswell.com/s/lily_otk/Z384WJ-2023-10-13-163010)
 
-### Q. どう使えばいいの？
-リベよりもクローズなので、自分の作業記録などを書きつらねるのが良いかと思われます  
-新規にご自分のチャンネルを作成され(times-ご自分のローマ字名)、ここに好きなように書かれるとよいかと思います。  
-使い方の参考 [#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z) 
+### Q. 通知うるさいんだが？
+`bot-jinja`や`times-oratake`がうるさいと感じるかもしれません。  
+その場合はチャンネルごとのミュートができますので検討してみてください。  
+そもそも初期設定で入っているチャンネルがいらないなぁと思ったら出るのも自由です  
+基本、このSlackの文化として入退場自由ですので、お互いチャンネル整理については不干渉でお願いします。  
+去る者は追わず来る者は拒まず。
 
 ### Q. 自分のチャンネルを作ってもいい？
-![](https://www.universal-music.co.jp/offcourse/wp-content/uploads/sites/13/2017/06/offcourse-main.jpg)
-もちろんです! お気軽に賑わせてください
-チャンネル名は周りと同様に
+![](https://www.universal-music.co.jp/offcourse/wp-content/uploads/sites/13/2017/06/offcourse-main.jpg)  
+もちろんです! お気軽に賑わせてください  
+チャンネル名は周りと同様に `times-hogepiyo` のフォーマットでお願いします。  
+作った際は#generalでbotが通知しますので、便乗して宣伝しちゃってもよいです。
+
+### Q. 過疎ってて呟き甲斐がないわね
+新規ユーザが自分のチャンネルに必ず入る設定にもできます。  
+よくわからない場合は[#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)で私にメンションとばしてください
+
+### Q. どう使えばいいの？
+リベよりもクローズなので、分報に自分の作業記録などを書きつらねるのが良いかと思われます  
+新規にご自分のチャンネルを作成され(times-ご自分のローマ字名)、ここに好きなように書かれるとよいかと思います。  
+
+また興味のある話題であればほかの人のtimesでも積極的に話に参加してみてください  
+使い方の参考: [#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z) 
 
 ### Q. 何だこの治安の悪いEmoji
 この<img src="https://emoji.slack-edge.com/T04BBQE7K16/chian/3aab01d6918ed316.png" alt="治安" width="32" />の「よい」Emojiは自由に追加していただいて構いません<img src="https://emoji.slack-edge.com/T04BBQE7K16/fast_parrot/9397e20b1db80f4c.gif" alt="fast_parrot" width="32" />。  
