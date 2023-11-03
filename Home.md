@@ -82,5 +82,5 @@ Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K
 ![プログラミング もくもく会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/1f2bf789-49d7-468f-b9c1-8ada409b5767)
 
 ## 文責
-oratake　　
+oratake  
 質問、提言などは[こちらの窓(#times-oratake)](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)まで
