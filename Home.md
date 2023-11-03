@@ -57,4 +57,4 @@ Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K
 
 ## 文責
 oratake
-質問、提言などは[こちらの窓(#times-oratake)](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z?cdn_fallback=2)まで
+質問、提言などは[こちらの窓(#times-oratake)](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)まで
