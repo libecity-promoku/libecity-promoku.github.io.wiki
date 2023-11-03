@@ -41,6 +41,17 @@ timesを作っている以上、参加してほしくない人はあまりいな
 作った際は#generalでbotが通知しますので、便乗して宣伝しちゃってもよいです。
 というかなんでもない時でもgeneralで宣伝してもらってよいです
 
+### Q. チャンネル名の頭についてる物の意味は？
+わりと至る所のSlackでこのチャンネル名の先頭にprefixをつけてジャンル分けするという手法がみられるので、真似してます
+とくに縛りとして設けているわけではないですが、以下なんとなくの参考です
+
+|prefix|説明|
+|:--:|:--|
+|bot|Slack botなどのbot実験用|
+|idbt|特定の話題についての広場です。idbtは井戸端のMUR読みです。|
+|news|Zennなどの情報をRSSなど活用して垂れ流す場所|
+|times|分報。|
+
 ### Q. 過疎ってて呟き甲斐がないわね
 新規ユーザが自分のチャンネルに必ず入る設定にもできます。  
 よくわからない場合は[#times-oratake](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)で私にメンションとばしてください
@@ -71,5 +82,5 @@ Emoji追加お待ちしてます<img src="https://emoji.slack-edge.com/T04BBQE7K
 ![プログラミング もくもく会](https://github.com/libecity-promoku/libecity-promoku.github.io/assets/3185871/1f2bf789-49d7-468f-b9c1-8ada409b5767)
 
 ## 文責
-oratake
+oratake　　
 質問、提言などは[こちらの窓(#times-oratake)](https://app.slack.com/client/T04BBQE7K16/C04B0NVEU8Z)まで
